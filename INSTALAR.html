@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RestaurantERP Pro — Guia de Instalação</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#c9a84c;--bg:#0a0a0a;--s1:#111;--bdr:#2a2a2a;--tx:#f0ece0;--tx2:#a09880}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--tx);min-height:100vh;padding:20px}
+.container{max-width:800px;margin:0 auto}
+.hero{text-align:center;padding:40px 20px;border-bottom:1px solid var(--bdr);margin-bottom:32px}
+.hero-icon{font-size:64px;margin-bottom:16px}
+h1{font-family:'Playfair Display',serif;font-size:32px;color:var(--gold);margin-bottom:8px}
+.hero p{font-size:16px;color:var(--tx2);line-height:1.6}
+.section{margin-bottom:32px}
+.section-title{font-family:'Playfair Display',serif;font-size:20px;color:var(--gold);margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.card{background:var(--s1);border:1px solid var(--bdr);border-radius:16px;padding:24px;margin-bottom:16px}
+.card h3{font-size:16px;font-weight:600;margin-bottom:12px;color:var(--tx)}
+.step{display:flex;gap:14px;margin-bottom:14px;align-items:flex-start}
+.step-num{width:28px;height:28px;border-radius:50%;background:var(--gold);color:#000;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.step-text{font-size:14px;color:var(--tx2);line-height:1.6}
+.step-text strong{color:var(--tx)}
+.badge{display:inline-block;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:600;margin-bottom:12px}
+.badge-android{background:rgba(82,196,126,.15);color:#52c47e}
+.badge-ios{background:rgba(82,130,224,.15);color:#5282e0}
+.badge-desktop{background:rgba(201,168,76,.15);color:var(--gold)}
+.badge-windows{background:rgba(155,109,224,.15);color:#9b6de0}
+.features{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:16px}
+.feature{background:#181818;border:1px solid var(--bdr);border-radius:10px;padding:14px;text-align:center}
+.feature-icon{font-size:24px;margin-bottom:6px}
+.feature-name{font-size:12px;color:var(--tx2)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:10px;border:none;cursor:pointer;font-size:14px;font-family:'DM Sans',sans-serif;font-weight:600;text-decoration:none;transition:all .2s;margin:4px}
+.btn-gold{background:var(--gold);color:#000}
+.btn-gold:hover{background:#e8c870;transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--tx2);border:1px solid var(--bdr)}
+.cta{text-align:center;padding:32px 20px;background:linear-gradient(135deg,rgba(201,168,76,.08),transparent);border:1px solid rgba(201,168,76,.2);border-radius:16px;margin-top:24px}
+.cta h2{font-family:'Playfair Display',serif;font-size:22px;color:var(--gold);margin-bottom:8px}
+.cta p{color:var(--tx2);font-size:14px;margin-bottom:16px}
+.note{background:rgba(82,130,224,.08);border:1px solid rgba(82,130,224,.2);border-radius:10px;padding:12px 16px;font-size:13px;color:#7aa0e0;margin-top:12px}
+code{background:#1a1a1a;border:1px solid var(--bdr);padding:2px 8px;border-radius:4px;font-family:monospace;font-size:12px;color:var(--gold)}
+@media(max-width:600px){h1{font-size:24px}.hero-icon{font-size:48px}.features{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="hero">
+    <div class="hero-icon">🍽</div>
+    <h1>RestaurantERP Pro</h1>
+    <p>Sistema completo de gestão financeira para restaurante<br>Funciona como app em qualquer dispositivo — sem App Store, sem custos.</p>
+  </div>
+
+  <!-- FUNCIONALIDADES -->
+  <div class="section">
+    <div class="section-title">⚡ O que está incluído</div>
+    <div class="features">
+      <div class="feature"><div class="feature-icon">📊</div><div class="feature-name">Dashboard em tempo real</div></div>
+      <div class="feature"><div class="feature-icon">💶</div><div class="feature-name">Faturação completa</div></div>
+      <div class="feature"><div class="feature-icon">📈</div><div class="feature-name">P&L Perdas & Ganhos</div></div>
+      <div class="feature"><div class="feature-icon">🧾</div><div class="feature-name">IVA & Fiscal</div></div>
+      <div class="feature"><div class="feature-icon">🏆</div><div class="feature-name">Top 10 Pratos</div></div>
+      <div class="feature"><div class="feature-icon">📦</div><div class="feature-name">Stock & Inventário</div></div>
+      <div class="feature"><div class="feature-icon">💳</div><div class="feature-name">Modos de Pagamento</div></div>
+      <div class="feature"><div class="feature-icon">👥</div><div class="feature-name">Análise de Clientes</div></div>
+      <div class="feature"><div class="feature-icon">☕</div><div class="feature-name">Cafés & Bebidas</div></div>
+      <div class="feature"><div class="feature-icon">👨‍💼</div><div class="feature-name">RH & Salários</div></div>
+      <div class="feature"><div class="feature-icon">📕</div><div class="feature-name">Export PDF</div></div>
+      <div class="feature"><div class="feature-icon">📗</div><div class="feature-name">Export Excel</div></div>
+      <div class="feature"><div class="feature-icon">📘</div><div class="feature-name">Export Word</div></div>
+      <div class="feature"><div class="feature-icon">🔄</div><div class="feature-name">Sync entre dispositivos</div></div>
+      <div class="feature"><div class="feature-icon">📴</div><div class="feature-name">Funciona offline</div></div>
+      <div class="feature"><div class="feature-icon">🔔</div><div class="feature-name">Notificações diárias</div></div>
+    </div>
+  </div>
+
+  <!-- ANDROID -->
+  <div class="section">
+    <div class="section-title">🤖 Instalar no Android</div>
+    <div class="card">
+      <div class="badge badge-android">Android · Chrome</div>
+      <div class="step"><div class="step-num">1</div><div class="step-text">Abra o ficheiro <strong>index.html</strong> no <strong>Google Chrome</strong> (pode copiar para o telemóvel via cabo, email ou Google Drive)</div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-text">Verá um banner automático na parte inferior: <strong>"Instalar RestaurantERP Pro"</strong> — toque em <strong>Instalar</strong></div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-text">Se o banner não aparecer: toque nos <strong>3 pontos ⋮</strong> no canto superior direito → <strong>"Adicionar ao ecrã inicial"</strong> ou <strong>"Instalar app"</strong></div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-text">A app aparece no ecrã inicial como qualquer outra app ✅ Funciona offline!</div></div>
+      <div class="note">💡 Também funciona em Firefox, Samsung Internet e Edge no Android.</div>
+    </div>
+  </div>
+
+  <!-- iOS -->
+  <div class="section">
+    <div class="section-title">🍎 Instalar no iPhone / iPad</div>
+    <div class="card">
+      <div class="badge badge-ios">iOS · Safari</div>
+      <div class="step"><div class="step-num">1</div><div class="step-text">Abra o ficheiro <strong>index.html</strong> no <strong>Safari</strong> (use AirDrop, iCloud Drive, ou email para transferir o ficheiro)</div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-text">Toque no botão de <strong>Partilhar ⎋</strong> na barra inferior do Safari</div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-text">Deslize para baixo na lista e toque em <strong>"Adicionar ao Ecrã de Início"</strong></div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-text">Toque em <strong>"Adicionar"</strong> no canto superior direito ✅</div></div>
+      <div class="note">⚠ No iOS use sempre o <strong>Safari</strong> — Chrome e Firefox no iOS não suportam instalação de PWA.</div>
+    </div>
+  </div>
+
+  <!-- DESKTOP CHROME -->
+  <div class="section">
+    <div class="section-title">💻 Instalar no PC / Mac (Chrome)</div>
+    <div class="card">
+      <div class="badge badge-desktop">Chrome / Edge · Desktop</div>
+      <div class="step"><div class="step-num">1</div><div class="step-text">Abra o <strong>index.html</strong> no Google Chrome ou Microsoft Edge</div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-text">Verá um ícone de <strong>instalar 📲</strong> na barra de endereço (lado direito) — clique nele</div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-text">Clique em <strong>"Instalar"</strong> — a app abre numa janela própria sem barra do browser ✅</div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-text">Fica disponível no menu Iniciar (Windows) ou no Launchpad (Mac)</div></div>
+    </div>
+  </div>
+
+  <!-- SINCRONIZAÇÃO -->
+  <div class="section">
+    <div class="section-title">🔄 Sincronizar entre Dispositivos</div>
+    <div class="card">
+      <h3>Os dados ficam guardados localmente em cada dispositivo. Para sincronizar:</h3>
+      <div class="step"><div class="step-num">1</div><div class="step-text">No dispositivo com os dados: vá a <strong>Relatórios → Exportar Backup Completo (.json)</strong></div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-text">Partilhe o ficheiro <code>.json</code> via WhatsApp, email, AirDrop, ou Google Drive para o outro dispositivo</div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-text">No outro dispositivo: <strong>Relatórios → Importar Backup</strong> → selecione o ficheiro <code>.json</code></div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-text">Todos os dados ficam sincronizados ✅</div></div>
+      <div class="note">💡 Recomendamos fazer backup diário ou semanal para evitar perda de dados. O ficheiro JSON contém toda a informação do ERP.</div>
+    </div>
+  </div>
+
+  <!-- ESTRUTURA DOS FICHEIROS -->
+  <div class="section">
+    <div class="section-title">📁 Estrutura dos Ficheiros</div>
+    <div class="card">
+      <p style="font-size:13px;color:var(--tx2);margin-bottom:14px">Mantenha todos os ficheiros juntos na mesma pasta:</p>
+      <div style="background:#0a0a0a;border:1px solid var(--bdr);border-radius:8px;padding:16px;font-family:monospace;font-size:13px;line-height:2;color:#a09880">
+        📁 restaurant-pwa/<br>
+        &nbsp;&nbsp;├── 📄 <span style="color:var(--gold)">index.html</span> &nbsp;&nbsp;&nbsp;← <span style="color:#5a5040">App principal</span><br>
+        &nbsp;&nbsp;├── 📄 <span style="color:#52c47e">manifest.json</span> &nbsp;← <span style="color:#5a5040">Configuração da app</span><br>
+        &nbsp;&nbsp;├── 📄 <span style="color:#5282e0">sw.js</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;← <span style="color:#5a5040">Modo offline</span><br>
+        &nbsp;&nbsp;├── 📄 <span style="color:#e07852">INSTALAR.html</span> &nbsp;← <span style="color:#5a5040">Este guia</span><br>
+        &nbsp;&nbsp;└── 📁 icons/ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;← <span style="color:#5a5040">Ícones da app</span><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── icon-72.png<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── icon-192.png<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── icon-512.png ...
+      </div>
+      <div class="note" style="margin-top:12px">⚠ <strong>Importante:</strong> Para o Service Worker funcionar (modo offline + instalação), os ficheiros têm de ser servidos via servidor web ou abertos localmente com o Chrome. Ao abrir diretamente com duplo clique, algumas funções PWA podem não funcionar.</div>
+    </div>
+  </div>
+
+  <!-- SERVIDOR LOCAL -->
+  <div class="section">
+    <div class="section-title">🖥 Servidor Local (Opcional — funcionalidade completa)</div>
+    <div class="card">
+      <p style="font-size:13px;color:var(--tx2);margin-bottom:14px">Para funcionalidade PWA completa (offline garantido + notificações), sirva os ficheiros com um servidor local:</p>
+      <div style="background:#0a0a0a;border:1px solid var(--bdr);border-radius:8px;padding:14px;font-family:monospace;font-size:12px;color:#52c47e;line-height:1.8">
+        # Python (já incluído no Mac/Linux):<br>
+        cd restaurant-pwa<br>
+        python3 -m http.server 8080<br>
+        <span style="color:#5a5040"># Abra: http://localhost:8080</span><br><br>
+        # Node.js:<br>
+        npx serve .<br><br>
+        # VS Code:<br>
+        <span style="color:#5a5040"># Instale a extensão "Live Server" e clique em "Go Live"</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="cta">
+    <h2>🍽 Pronto para começar!</h2>
+    <p>Abra o index.html e instale a app no seu dispositivo preferido</p>
+    <a href="index.html" class="btn btn-gold">📲 Abrir RestaurantERP Pro</a>
+  </div>
+
+  <div style="text-align:center;margin-top:24px;font-size:11px;color:#333;padding:16px">
+    RestaurantERP Pro · PWA v2.0 · Todos os dados guardados localmente no seu dispositivo
+  </div>
+
+</div>
+</body>
+</html>
